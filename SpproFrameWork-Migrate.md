@@ -19,15 +19,13 @@ Include the files into your projects.
 ![](https://s10.postimg.org/ge4nxvtmx/screen45_PNG.png)
 
 Start accessing your lists via Strongly Typed C#
-`  SecureString password = FetchPasswordFromConsole(); //Create Secure String Password`
-        `try`
-          `{`
-            `using (var context = new ClientContext(webSPOUrl))  //Create Client Context using Shaerpoint URL`
-            `{`
-                `context.Credentials = new SharePointOnlineCredentials(userName, password);  //Use Credentials`
-                `SpContext SpoContext = new SpContext(context); //Sp Context. Class Named via the SpproFramework GUI`
-                `var property = SpContext.Properties.Query("Id=3")[0];  //Get First entity with ID = 3, Any field can be used to query`
-                `property.Description = "My House"; //Update the Entity Property`
-                `SpContext.UpdateOrCreate(property); //Save Change back to SharePoint`
-            `}   `
-        `}`
+
+            SecureString password = FetchPasswordFromConsole(); //Create Secure String Password
+            using (var context = new ClientContext(webSPOUrl))  //Create Client Context using Shaerpoint URL
+            {
+                context.Credentials = new SharePointOnlineCredentials(userName, password);  //Use Credentials
+                SpContext SpoContext = new SpContext(context); //Sp Context. Class Named via the SpproFramework GUI
+                var property = SpContext.Properties.Query("Id=3")[0];  //Get First entity with ID = 3, Any field can be used to query
+                property.Description = "My House"; //Update the Entity Property
+                SpContext.UpdateOrCreate(property); //Save Change back to SharePoint
+              }   
