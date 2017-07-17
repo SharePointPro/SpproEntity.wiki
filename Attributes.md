@@ -1,4 +1,4 @@
-# SpproFramework.Attributes.SpproFieldAttribute : Attribute
+### SpproFramework.Attributes.SpproFieldAttribute : Attribute
 Some fields are not able to be determined via reflection and require to be decorated. The majority of these attributes will be decorated via the Model Builder.
 
     public string FieldType { get; set; }    
@@ -13,7 +13,7 @@ Example:
     [SpproFieldAttribute(FieldType = "Counter", ReadOnly = true, SpName = "ID")]
     public int ID { get; set; }
 
-# SpproFramework.Attributes.SpproNavigationAttribute: Attribute
+### SpproFramework.Attributes.SpproNavigationAttribute: Attribute
 If you want to use lazy loading then create a property in your model and decorate with this class. Beware that for every Navigation Property you have in your model, another call to SharePoint will be made. You will also need to be careful of self referencing loop. - Future additions will include ignoring self referencing loops and only traversing 1   
 
     public bool NavigationProperty { get; set; }
