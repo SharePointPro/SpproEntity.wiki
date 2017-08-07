@@ -5,7 +5,9 @@ Attributes:
 
 * File
 SharePoint.File will be converted to SpproFramework.Model.SpproFile
+
 Usage: 
+
         //Entity Class
         [SpproFieldAttribute(FieldType="File")]
         public SpproFile FileRef { get; set; }
