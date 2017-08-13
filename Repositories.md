@@ -7,7 +7,7 @@ To use the extended Document Library Repository, change the SpContext class from
 
     public virtual SpproDocLibraryRepository<MyDocLibrary> MyDocLibrary { get; set; }
 
-### SpproRepository
+## SpproRepository
 **List<T> Query(string queryString)** - Query list via query string. 
 example:
 
@@ -29,7 +29,7 @@ example:
 
 **T Create(string formData, string user = "")**
 
-### SpproDocLibraryRepository
+## SpproDocLibraryRepository
 
 **Folder CreateFolder(string fullFolderUrl)**
 
