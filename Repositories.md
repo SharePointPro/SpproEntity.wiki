@@ -12,8 +12,8 @@ To use the extended Document Library Repository, change the SpContext class from
 example:
 
     MyList.Query("ID=5");        //Get All items (Will throw an error if exceeds list threshold) unless you use an indexed column
-    MyList.Query("ID>=5||ID<=10");
-    MyList.Query("Title=My Title&&Name=John")
+    MyList.Query("ID>=5||ID<=10");  //Or example
+    MyList.Query("Title=My Title&Name=John") //And Example
 
 **T GetById(int id)**
 
