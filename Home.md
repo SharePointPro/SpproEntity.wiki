@@ -17,3 +17,4 @@ The migration will create a SpBaseContext class with a repository for each list.
 
 # Repositories
 Repositories are where all the action happens. Read more about them here:
+https://github.com/SharePointPro/SpproEntity/wiki/Repositories
