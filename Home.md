@@ -14,3 +14,6 @@ The migration will create a SpBaseContext class with a repository for each list.
     public virtual SpproDocLibraryRepository<MyDocLibrary> MyDocLibrary{ get; set; } //Current version of migration will not automatically set Repository to SpproDocLibrary, this will need to be edited manually
     public virtual SpproRepository<MyList> MyList { get; set; }
     }
+
+# Repositories
+Repositories are where all the action happens. Read more about them here:
